@@ -55,6 +55,6 @@ Python con PyQt5 per l'interfaccia e `pynput` per leggere e simulare mouse e tas
 
 ## Stato e limiti
 
-Funziona su macOS e richiede i permessi di accessibilità per controllare mouse e tastiera. È un progetto personale, concluso nel 2024: il README lo dice apertamente, e può capitare che si blocchi.
+Funziona su macOS e richiede i permessi di accessibilità per controllare mouse e tastiera. È un progetto personale, concluso nel 2024.
 
 I limiti: le macro dipendono dalla posizione delle finestre e dalla risoluzione, quindi non sono portabili tra schermi diversi; e non c'è un controllo su cosa la macro faccia, quindi una registrazione sbagliata si riproduce così com'è.
