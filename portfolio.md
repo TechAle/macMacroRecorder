@@ -8,7 +8,7 @@ stack:
   - PyQt5
   - pynput
 languages: [Python]
-types: [tool]
+types: [tool, automation]
 priority: 4
 status: finished
 start_date: 2024-04
