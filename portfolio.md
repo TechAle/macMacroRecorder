@@ -1,19 +1,20 @@
 ---
 name: "Mac Macro Recorder"
-tagline: Registra mouse e tastiera, poi li riproduce
-description: App per macOS che registra le azioni di mouse e tastiera e le riproduce. Si fa una volta a mano quello che va ripetuto, si corregge l'elenco e lo si lancia con una scorciatoia.
-highlight: Automazione senza scrivere codice
+tagline: Registra una routine e la ripete, con le azioni modificabili
+description: App macOS in Python e PyQt5 che registra mouse e tastiera, mostra le azioni come elenco modificabile e le riproduce con una scorciatoia. Le azioni sono scoperte a runtime, quindi aggiungerne una è aggiungere un file.
+highlight: PyQt5 · azioni a runtime · macOS
 stack:
-  - Python
-  - PyQt5
-  - pynput
-languages: [Python]
+  linguaggi: [Python]
+  desktop: [PyQt5]
+  automazione: [pynput]
 types: [tool, automation, concorrenza]
 priority: 4
 status: finished
 start_date: 2024-04
 end_date: 2024-11
 ---
+
+Un registratore di macro per macOS che trasforma una sequenza di azioni in un file di testo correggibile e la ripete con una scorciatoia.
 
 ## Contesto
 
